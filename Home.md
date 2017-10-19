@@ -14,11 +14,17 @@ MATPLOT is python code of the platform for drawing figures with matplotlib.
 3. push Save and select directory that you want to save the figure 
    
 x,y   : chose data line for x,y axis
+
 lw    : line width 
+
 label : label for each plot line
+
 lc    : color
+
 lt    : select linetype
+
 Scale : log scale can be used
+
 Limit : you can chose the maximum and minimum scale
 Label : Label for x and y axis
 Legend: Legend appears
