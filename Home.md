@@ -22,5 +22,5 @@ cd ./MAT_PLOT
 python3 matplot2.py
 
 ## 作図
-![](https://drive.google.com/file/d/10Ow-filMb1ZmNo4X-uVkRroj7uz902L2/view?usp=sharing)
+![image](https://drive.google.com/file/d/10Ow-filMb1ZmNo4X-uVkRroj7uz902L2/view?usp=sharing)
 
