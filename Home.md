@@ -19,6 +19,7 @@ python3 において
 
 ## 起動
 cd ./MAT_PLOT
+
 python3 matplot2.py
 
 ## 作図
