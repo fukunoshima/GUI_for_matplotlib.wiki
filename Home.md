@@ -1,30 +1,26 @@
-## Welcome to the MATPLOT wiki!
+# MATPLOTへようこそ
+MATPLOTはGUIを用いて簡単に２次元グラフをかけるコードです。
+また、一度描いたグラフはpythonコードとしても出力されるため、再現したりより詳細に作り変えることも可能です。
 
-MATPLOT is a python code of the platform for drawing figures with matplotlib.
+# Download
+**MAT_PLOT** フォルダーをダウンロードしてください。
 
-** Need to install PyQt5 and matplotlib **
-Run the following command from a terminal,
-pip3 install pyqt5
-pip3 install matplotlib
+# 環境設定
+python3 において
+- pyqt5 
+- matplotlib
+をimportする必要があります。
 
-## SET UP
-1. Download and decompress MATPLOT.tar.bz2 at your home directory (~/) 
-2. Command python3 ~/MAT_PLOT/matplot2.py on a terminal
+ターミナルで
+`pip3 install pyqt5 matplotlib`
+などで設定できます。
 
-## DRAW FIGURE FROM DATAFILE
-1. push "file" and select a data file
-2. push Plot! and figure appears
-3. push Save and select a directory that you want to save the figure 
-   
-* x,y   : chose data line for x,y axis
-* lw    : line width 
-* label : label for each plot line
-* lc    : color
-* lt    : select a line type
-* Scale : log scale can be used
-* Limit : you can choose the maximum and minimum scale
-* Label : Label for x and y axis
-* Legend: Legend appears
-* loc   : the place of legend
-* save filename: you can change save filename.
+# 使い方
+
+## 起動
+cd ./MAT_PLOT
+python3 matplot2.py
+
+## 作図
+![](https://drive.google.com/file/d/10Ow-filMb1ZmNo4X-uVkRroj7uz902L2/view?usp=sharing)
 
