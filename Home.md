@@ -24,5 +24,9 @@ python3 において
 - `cd ./MAT_PLOT`
 - `python3 matplot2.py`
 
-## 作図
-![](https://drive.google.com/file/d/10Ow-filMb1ZmNo4X-uVkRroj7uz902L2/preview)
+## 作図 & 保存
+- **find**ボタンを押し、ファイルを選択
+- 各オプションを選択
+- **plot**を押すと図が描かれる
+
+
