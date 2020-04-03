@@ -1,6 +1,9 @@
 # MATPLOTへようこそ
+
 MATPLOTはGUIを用いて簡単に２次元グラフをかけるコードです。
-また、一度描いたグラフはpythonコードとしても出力されるため、再現したりより詳細に作り変えることも可能です。
+また、一度描いたグラフはpythonコードとして記録されるので、直接実行や編集することで、
+再度同じ図を出力することや、より詳細に手を加えることが可能です。
+
 
 # Download
 **MAT_PLOT** フォルダーをダウンロードしてください。
@@ -18,9 +21,8 @@ python3 において
 # 使い方
 
 ## 起動
-cd ./MAT_PLOT
-
-python3 matplot2.py
+- `cd ./MAT_PLOT`
+- `python3 matplot2.py`
 
 ## 作図
 ![](https://drive.google.com/file/d/10Ow-filMb1ZmNo4X-uVkRroj7uz902L2/preview)
